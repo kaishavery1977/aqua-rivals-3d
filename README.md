@@ -1,5 +1,16 @@
 # 🌊 Aqua Rivals 3D
 
+<p align="center">
+  <a href="https://github.com/kaishavery1977">
+    <img src="docs/social-preview.png" width="100%" alt="Aqua Rivals 3D — 3D aquarium race (Python + Panda3D). Click to view Kais Havery on GitHub.">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/kaishavery1977"><b>👤 View all my projects on GitHub (@kaishavery1977)</b></a>
+  &nbsp;·&nbsp; <a href="https://github.com/kaishavery1977?tab=repositories">All repositories</a>
+</p>
+
 <p align="center"><b>A 3D competitive aquarium game for Windows PC — Python + Panda3D.</b><br>
 Two players share one keyboard and one screen: each owns an aquarium, catches
 wild fish, feeds them until they mature, and races through ten campaign levels.</p>
